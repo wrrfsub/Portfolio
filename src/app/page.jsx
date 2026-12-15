@@ -75,6 +75,19 @@ const TOUR = [
 
 const jobs = [
   {
+    role: 'founder & developer',
+    company: 'AntiVPN',
+    url: 'https://antivpn.cloud/',
+    logo: '/img/antivpn.png',
+    about: 'anti-vpn for game servers: every player is checked as they join, and vpns, proxies, tor and rented servers get kicked before they spawn. a plugin for minecraft, an api for every other game.',
+    period: '12/2026 – present',
+    points: [
+      'built the whole thing: the detection api, the dashboard and the minecraft plugin, one jar for paper, spigot, velocity and bungeecord.',
+      'checks come back with a p99 under 2 ms at 2,000 checks a second in load testing, fast enough to run on every join.',
+      'shipped an mcp server and a management api so claude, chatgpt or cursor can look up detections for you.',
+    ],
+  },
+  {
     role: 'jr. swe & support',
     company: 'serveros',
     url: 'https://serveros.com/',
