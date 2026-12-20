@@ -164,6 +164,8 @@ const jobs = [
   },
 ]
 
+const job = (company) => jobs.find((j) => j.company === company)
+
 export default function Home() {
   const [now, setNow] = useState('')
   const [bd, setBd] = useState(null)
@@ -313,11 +315,11 @@ export default function Home() {
         {bd?.today && <h2 className="bday-title">it's my birthday today, i'm turning {bd.age}</h2>}
         <p data-guide="intro">i'm shakti (s4way), a self taught <span className="quip" data-quip="i'm bad with design xd" tabIndex={0}>developer</span> from chitwan, nepal 🇳🇵, working in the hosting industry. oh and i use <span className="quip" data-quip="ok it's cachyos, but that's arch based so it counts" tabIndex={0}>arch</span> btw.</p>
         <p>
-          i'm currently a jr. swe at <span className="relative" data-guide="serveros"><a className="link" style={{ color: 'var(--blue)' }} {...peek(jobs[0])} href="https://serveros.com/" target="_blank" rel="noreferrer">serveros</a><a className="oss" href="https://github.com/serveroshq/panel" target="_blank" rel="noreferrer"><svg width="40" height="30" viewBox="0 0 40 30" aria-hidden="true"><path d="M37 6C25 4 12 9 5 26" /><path d="M5 26l-.5-8M5 26l7-4" /></svg><span>it's open source!</span></a></span><a className="muted text-[13px] hover:text-white sm:hidden" href="https://github.com/serveroshq/panel" target="_blank" rel="noreferrer"> (open source)</a>, a linux server management panel,
-          and admin at <a className="link" style={{ color: 'var(--orange)' }} {...peek(jobs[1])} href="https://discordjoblist.com/" target="_blank" rel="noreferrer">discordjoblist</a>,
+          i'm currently a jr. swe at <span className="relative" data-guide="serveros"><a className="link" style={{ color: 'var(--blue)' }} {...peek(job('serveros'))} href="https://serveros.com/" target="_blank" rel="noreferrer">serveros</a><a className="oss" href="https://github.com/serveroshq/panel" target="_blank" rel="noreferrer"><svg width="40" height="30" viewBox="0 0 40 30" aria-hidden="true"><path d="M37 6C25 4 12 9 5 26" /><path d="M5 26l-.5-8M5 26l7-4" /></svg><span>it's open source!</span></a></span><a className="muted text-[13px] hover:text-white sm:hidden" href="https://github.com/serveroshq/panel" target="_blank" rel="noreferrer"> (open source)</a>, a linux server management panel,
+          and admin at <a className="link" style={{ color: 'var(--orange)' }} {...peek(job('DiscordJobList'))} href="https://discordjoblist.com/" target="_blank" rel="noreferrer">discordjoblist</a>,
           shipping features and helping users fix whatever broke.
         </p>
-        <p>i also run <a className="link" data-guide="studio" {...peek(jobs[2])} href="https://discord.gg/wmctpwXXUD" target="_blank" rel="noreferrer">subwaystudios</a>, a small freelance studio where i take client projects from first brief to after launch support. stuff i sell lives on <a className="link" style={{ color: 'var(--pink)' }} href="https://builtbybit.com/creators/s4way.652483/" target="_blank" rel="noreferrer">builtbybit</a>.</p>
+        <p>i also run <a className="link" data-guide="studio" {...peek(job('subwaystudios'))} href="https://discord.gg/wmctpwXXUD" target="_blank" rel="noreferrer">subwaystudios</a>, a small freelance studio where i take client projects from first brief to after launch support. stuff i sell lives on <a className="link" style={{ color: 'var(--pink)' }} href="https://builtbybit.com/creators/s4way.652483/" target="_blank" rel="noreferrer">builtbybit</a>.</p>
         <p data-guide="socials">
           find me on <a className="link" href="https://github.com/wrrfsub" target="_blank" rel="noreferrer">github</a>,{' '}
           <a className="link" href="https://discord.com/users/1338099754080665651" target="_blank" rel="noreferrer">discord</a>,{' '}
