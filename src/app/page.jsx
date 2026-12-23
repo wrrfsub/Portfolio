@@ -88,6 +88,19 @@ const jobs = [
     ],
   },
   {
+    role: 'freelance developer',
+    company: 'Server.Vote',
+    url: 'https://server.vote/en',
+    logo: '/img/servervote.png',
+    about: 'game server list ranked by player votes: minecraft and vintage story servers, checked every five minutes, in english and spanish.',
+    period: '12/2026 – present',
+    points: [
+      'built the website and the backend for a client, from the server listings and daily vote race to the owner dashboard and paid plans.',
+      'servers get pinged every five minutes so player counts and online status stay live.',
+      'still maintain it for the client: fixes, new features and keeping it running.',
+    ],
+  },
+  {
     role: 'jr. swe & support',
     company: 'serveros',
     url: 'https://serveros.com/',
